@@ -1,0 +1,11 @@
+genre_1,genre_2,support,both_labels_recalled
+Comedy,Drama,93,0.3978494623655914
+Drama,Romance,87,0.5402298850574713
+Comedy,Romance,78,0.5769230769230769
+Drama,Thriller,53,0.6037735849056604
+Crime,Drama,46,0.5217391304347826
+Action,Drama,44,0.20454545454545456
+Horror,Thriller,37,0.5675675675675675
+Crime,Thriller,36,0.6666666666666666
+Action,Thriller,35,0.4857142857142857
+Action,Adventure,32,0.375

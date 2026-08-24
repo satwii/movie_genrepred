@@ -1,0 +1,13 @@
+id,title,actual_genres,predicted_genres,visual_gate,text_gate,fusion_sample_f1
+12144,The Land Before Time,Adventure | Animation | Family,Adventure | Animation | Comedy | Family | Fantasy,0.517553448677063,0.482446551322937,0.7499999999999999
+113012,Distant Thunder,Foreign,Drama | Foreign,0.4567633867263794,0.5432366132736206,0.6666666666666666
+37659,When You're Strange,Documentary | Music,Drama,0.38525640964508057,0.6147435903549194,0.0
+84288,The Invisible War,Crime | Documentary | Drama | History,Documentary | History,0.38962090015411377,0.6103790998458862,0.6666666666666666
+63481,Calmos,Comedy,Comedy | Drama,0.4674968123435974,0.5325031876564026,0.6666666666666666
+153936,Back to School with Franklin,Adventure | Animation | Family,Animation | Comedy | Family | Fantasy | TV Movie,0.5327516794204712,0.4672483205795288,0.5
+3938,Blondie Plays Cupid,Comedy,Comedy,0.51751708984375,0.48248291015625,1.0
+297421,Of Men and War,Documentary,Documentary,0.3747433125972748,0.6252566576004028,1.0
+40470,Flirty Birdy,Animation,Comedy | Family,0.5178099274635315,0.4821900725364685,0.0
+352036,Jay Pharoah: Can I Be Me?,Comedy,Comedy,0.44493362307548523,0.5550663471221924,1.0
+392734,Jeremiah Tower: The Last Magnificent,Documentary,Documentary,0.3909292221069336,0.6090707778930664,1.0
+451955,The Double Lover,Thriller,Drama | Romance | Thriller,0.4528183341026306,0.5471816658973694,0.5

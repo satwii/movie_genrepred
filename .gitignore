@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+*.egg-info/
+data/processed/
+artifacts/models/*.pt
+artifacts/results/*.npz
+.streamlit/secrets.toml
+
+# Local datasets and generated training tensors
+raw_data/
+data_merged/
+data_merged.zip
+data/processed/
+
+# Large legacy model exports and checkpoints
+models/*.keras
+models/*.h5
+artifacts/models/*.pt
+artifacts/results/*.npz
+
+# Local plotting/cache output
+artifacts/.mplconfig/
+.tmp_report_render/

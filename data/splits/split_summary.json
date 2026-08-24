@@ -1,0 +1,85 @@
+{
+  "rows": 5731,
+  "duplicate_group_leakage": 0,
+  "id_overlap": 0,
+  "splits": {
+    "train": {
+      "rows": 4012,
+      "fraction": 0.7000523468853603,
+      "genre_counts": {
+        "Action": 517,
+        "Adventure": 278,
+        "Animation": 183,
+        "Comedy": 1166,
+        "Crime": 367,
+        "Documentary": 299,
+        "Drama": 1885,
+        "Family": 240,
+        "Fantasy": 221,
+        "Foreign": 162,
+        "History": 146,
+        "Horror": 398,
+        "Music": 136,
+        "Mystery": 222,
+        "Romance": 615,
+        "Science Fiction": 260,
+        "TV Movie": 67,
+        "Thriller": 579,
+        "War": 142,
+        "Western": 101
+      }
+    },
+    "validation": {
+      "rows": 860,
+      "fraction": 0.1500610713662537,
+      "genre_counts": {
+        "Action": 115,
+        "Adventure": 60,
+        "Animation": 39,
+        "Comedy": 269,
+        "Crime": 79,
+        "Documentary": 64,
+        "Drama": 421,
+        "Family": 52,
+        "Fantasy": 48,
+        "Foreign": 35,
+        "History": 31,
+        "Horror": 85,
+        "Music": 29,
+        "Mystery": 48,
+        "Romance": 144,
+        "Science Fiction": 56,
+        "TV Movie": 14,
+        "Thriller": 136,
+        "War": 31,
+        "Western": 22
+      }
+    },
+    "test": {
+      "rows": 859,
+      "fraction": 0.14988658174838598,
+      "genre_counts": {
+        "Action": 120,
+        "Adventure": 60,
+        "Animation": 39,
+        "Comedy": 277,
+        "Crime": 79,
+        "Documentary": 64,
+        "Drama": 399,
+        "Family": 51,
+        "Fantasy": 47,
+        "Foreign": 34,
+        "History": 31,
+        "Horror": 86,
+        "Music": 29,
+        "Mystery": 48,
+        "Romance": 149,
+        "Science Fiction": 55,
+        "TV Movie": 14,
+        "Thriller": 138,
+        "War": 30,
+        "Western": 22
+      }
+    }
+  }
+}

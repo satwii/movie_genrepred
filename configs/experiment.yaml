@@ -1,0 +1,51 @@
+project:
+  name: CineSense
+  seed: 42
+
+data:
+  metadata_csv: data_merged/movies_final_aligned.csv
+  posters_dir: data_merged/images_merged
+  processed_dir: data/processed
+  splits_dir: data/splits
+  id_column: id
+  title_column: title
+  overview_column: overview
+  tagline_column: tagline
+  genres_column: genres_list
+  image_column: filename
+  train_fraction: 0.70
+  validation_fraction: 0.15
+  test_fraction: 0.15
+
+features:
+  clip_model: openai/clip-vit-base-patch32
+  sbert_model: sentence-transformers/all-MiniLM-L6-v2
+  batch_size: 32
+  dtype: float32
+
+model:
+  architecture: gated
+  projection_dim: 256
+  hidden_dim: 128
+  dropout: 0.30
+
+training:
+  loss: asymmetric
+  gamma_positive: 0.0
+  gamma_negative: 4.0
+  clip: 0.05
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  batch_size: 64
+  epochs: 50
+  patience: 5
+  threshold_grid:
+    start: 0.10
+    stop: 0.80
+    step: 0.05
+
+outputs:
+  models_dir: artifacts/models
+  results_dir: artifacts/results
+  thresholds_file: artifacts/models/thresholds.json
+

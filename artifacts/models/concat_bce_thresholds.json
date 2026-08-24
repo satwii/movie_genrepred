@@ -1,0 +1,22 @@
+{
+  "Action": 0.4,
+  "Adventure": 0.15,
+  "Animation": 0.45,
+  "Comedy": 0.15,
+  "Crime": 0.35,
+  "Documentary": 0.4,
+  "Drama": 0.25,
+  "Family": 0.25,
+  "Fantasy": 0.15,
+  "Foreign": 0.15,
+  "History": 0.1,
+  "Horror": 0.4,
+  "Music": 0.25,
+  "Mystery": 0.2,
+  "Romance": 0.2,
+  "Science Fiction": 0.3,
+  "TV Movie": 0.1,
+  "Thriller": 0.15,
+  "War": 0.4,
+  "Western": 0.35
+}

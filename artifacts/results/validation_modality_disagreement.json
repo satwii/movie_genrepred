@@ -1,0 +1,7 @@
+{
+  "text_better_than_image": 323,
+  "image_better_than_text": 315,
+  "equal_text_image": 222,
+  "fusion_improves_over_both": 144,
+  "fusion_worse_than_best_unimodal": 358
+}

@@ -1,0 +1,26 @@
+{
+  "overview_present": {
+    "rows": 836,
+    "micro_f1": 0.573053152039555,
+    "macro_f1": 0.5143816246205384,
+    "mean_average_precision": 0.5387703823249982
+  },
+  "overview_missing": {
+    "rows": 23,
+    "micro_f1": 0.41791044776119407,
+    "macro_f1": 0.15132478632478633,
+    "mean_average_precision": 0.40993985684203066
+  },
+  "tagline_present": {
+    "rows": 336,
+    "micro_f1": 0.5933446136491822,
+    "macro_f1": 0.518326846907284,
+    "mean_average_precision": 0.5419816133262821
+  },
+  "tagline_missing": {
+    "rows": 523,
+    "micro_f1": 0.553227875160325,
+    "macro_f1": 0.48386410586844875,
+    "mean_average_precision": 0.5113257259503322
+  }
+}
